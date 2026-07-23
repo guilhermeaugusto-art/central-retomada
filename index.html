@@ -25,88 +25,95 @@ body { font-family:var(--body); background:var(--bg); color:var(--ink); line-hei
 .topbar .sep { color:var(--line2); }
 .topbar .ctx { color:var(--accent); }
 .logo-mark { height:17px; width:auto; display:block; }
-.layout { display:grid; grid-template-columns:236px minmax(0,1fr); gap:clamp(1.6rem,3vw,3.4rem); align-items:start; padding-top:1.6rem; }
+.layout { display:grid; grid-template-columns:200px minmax(0,1fr); gap:clamp(1.6rem,3vw,3.4rem); align-items:start; padding-top:1.6rem; }
 nav.toc { position:sticky; top:1rem; font-size:0.83rem; }
-nav.toc .t-label { font-family:var(--mono); font-size:0.6rem; text-transform:uppercase; letter-spacing:0.13em; color:var(--soft); margin-bottom:0.6rem; padding-left:0.6rem; }
-nav.toc a { display:flex; gap:0.55rem; align-items:baseline; color:var(--muted); text-decoration:none; padding:0.34rem 0.6rem; border-radius:7px; line-height:1.3; border-left:2px solid transparent; }
+nav.toc .t-label { font-family:var(--mono); font-size:0.6rem; text-transform:uppercase; letter-spacing:0.13em; color:var(--soft); margin-bottom:0.7rem; padding-left:0.6rem; }
+nav.toc a { display:flex; gap:0.55rem; align-items:baseline; color:var(--muted); text-decoration:none; padding:0.5rem 0.6rem; border-radius:7px; line-height:1.3; border-left:2px solid transparent; }
+nav.toc a + a { margin-top:0.25rem; }
 nav.toc a:hover { background:var(--surface); color:var(--ink); }
 nav.toc a.on { background:var(--surface); color:var(--ink); border-left-color:var(--accent); box-shadow:var(--shadow); }
 nav.toc a .n { font-family:var(--mono); font-size:0.64rem; color:var(--accent); min-width:1.15rem; }
 main { min-width:0; padding-top:0.6rem; }
-section { margin-bottom:3.2rem; scroll-margin-top:1rem; }
-.sec-head { display:flex; align-items:baseline; gap:0.9rem; margin-bottom:0.9rem; padding-top:1.8rem; border-top:1px solid var(--line2); }
+section { margin-bottom:3rem; scroll-margin-top:1rem; }
+.sec-head { display:flex; align-items:baseline; gap:0.9rem; margin-bottom:0.8rem; padding-top:1.8rem; border-top:1px solid var(--line2); }
 section:first-of-type .sec-head { border-top:none; padding-top:0.4rem; }
 .sec-head .num { font-family:var(--head); font-weight:800; font-size:1.9rem; color:var(--accent); letter-spacing:-0.03em; line-height:1; }
 .sec-head h2 { font-family:var(--head); font-weight:700; font-size:1.5rem; letter-spacing:-0.02em; }
-p.lead { color:var(--muted); max-width:76em; margin-bottom:1.1rem; font-size:0.95rem; }
+p.lead { color:var(--muted); max-width:74em; margin-bottom:1rem; font-size:0.92rem; }
 p.lead strong { color:var(--ink); }
-h3.sub-h { font-family:var(--head); font-weight:600; font-size:1.04rem; letter-spacing:-0.01em; margin:1.7rem 0 0.6rem; }
-table.tbl { width:100%; border-collapse:separate; border-spacing:0; margin:1rem 0 1.3rem; font-size:0.88rem; background:var(--surface); border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:var(--shadow); }
-table.tbl th { font-family:var(--mono); font-size:0.63rem; text-transform:uppercase; letter-spacing:0.09em; color:var(--soft); font-weight:500; text-align:left; padding:0.7rem 1rem; background:#fafbfc; border-bottom:1px solid var(--line); }
-table.tbl td { padding:0.68rem 1rem; border-bottom:1px solid var(--line); vertical-align:top; }
+h3.sub-h { font-family:var(--head); font-weight:600; font-size:1.04rem; letter-spacing:-0.01em; margin:1.6rem 0 0.6rem; }
+table.tbl { width:100%; border-collapse:separate; border-spacing:0; margin:0.9rem 0 1.2rem; font-size:0.86rem; background:var(--surface); border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:var(--shadow); }
+table.tbl th { font-family:var(--mono); font-size:0.62rem; text-transform:uppercase; letter-spacing:0.09em; color:var(--soft); font-weight:500; text-align:left; padding:0.65rem 1rem; background:#fafbfc; border-bottom:1px solid var(--line); }
+table.tbl td { padding:0.62rem 1rem; border-bottom:1px solid var(--line); vertical-align:top; }
 table.tbl tr:nth-child(even) td { background:#fcfcfd; }
 table.tbl tr:last-child td { border-bottom:none; }
-.tbl-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:1rem 0 1.3rem; }
+.tbl-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0.9rem 0 1.2rem; }
 .tbl-wrap table.tbl { margin:0; min-width:640px; }
 .pill { display:inline-block; font-family:var(--mono); font-size:0.62rem; letter-spacing:0.05em; padding:0.16rem 0.55rem; border-radius:999px; background:var(--bg); border:1px solid var(--line2); color:var(--muted); white-space:nowrap; }
 .pill.hot { background:var(--accent-bg); border-color:var(--accent-line); color:var(--accent-dark); }
 .pill.roteiro { background:var(--ok-bg); border-color:#c9e3d4; color:var(--ok); }
-.note { background:var(--accent-bg); border:1px solid var(--accent-line); border-radius:12px; padding:0.95rem 1.15rem; margin:1.1rem 0; font-size:0.88rem; }
+.note { background:var(--accent-bg); border:1px solid var(--accent-line); border-radius:12px; padding:0.85rem 1.1rem; margin:1rem 0; font-size:0.86rem; }
 .note .n-label { font-family:var(--mono); font-size:0.6rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--accent-dark); display:block; margin-bottom:0.3rem; }
 .copy { font-family:var(--mono); font-size:0.75rem; background:var(--accent-bg); border:1px solid var(--accent-line); border-radius:6px; padding:0.1rem 0.5rem; white-space:nowrap; color:var(--accent-dark); }
-.tone { display:grid; grid-template-columns:1fr 1fr; gap:0.9rem; margin:1.1rem 0; }
-.tone .t-col { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; box-shadow:var(--shadow); font-size:0.87rem; }
-.tone .t-col h4 { font-family:var(--mono); font-size:0.63rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.55rem; }
+.tone { display:grid; grid-template-columns:1fr 1fr; gap:0.9rem; margin:1rem 0; }
+.tone .t-col { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; box-shadow:var(--shadow); font-size:0.86rem; }
+.tone .t-col h4 { font-family:var(--mono); font-size:0.63rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.5rem; }
 .tone .t-col.yes h4 { color:var(--ok); }
 .tone .t-col.no h4 { color:var(--warn); }
 .tone .t-col ul { list-style:none; }
-.tone .t-col li { padding:0.32rem 0; border-bottom:1px dashed var(--line); line-height:1.45; }
+.tone .t-col li { padding:0.3rem 0; border-bottom:1px dashed var(--line); line-height:1.4; }
 .tone .t-col li:last-child { border-bottom:none; }
 .tone .t-col li strong { font-weight:600; }
-.fam-head { display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; margin:0.2rem 0 0.9rem; }
+.fam-head { display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; margin:0.2rem 0 0.7rem; }
 .fam-badge { font-family:var(--head); font-weight:700; font-size:0.78rem; letter-spacing:0.05em; color:#fff; background:var(--accent); border-radius:8px; padding:0.3rem 0.65rem; }
 .fam-badge.dark { background:var(--ink); }
 .fam-share { font-family:var(--mono); font-size:0.68rem; color:var(--soft); }
-/* Card de etapa: agrupa as mensagens de um mesmo momento */
-.etapa { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:1rem 1.2rem 1.05rem; margin:1.15rem 0; box-shadow:var(--shadow); }
-.etapa-h { display:flex; align-items:center; gap:0.7rem; flex-wrap:wrap; margin:0 0 0.35rem; }
+.etapa { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:1rem 1.2rem 1.05rem; margin:1rem 0; box-shadow:var(--shadow); }
+.etapa-h { display:flex; align-items:center; gap:0.7rem; flex-wrap:wrap; margin:0 0 0.3rem; }
 .etapa-h .e-day { font-family:var(--mono); font-size:0.66rem; color:#fff; background:var(--ink); padding:0.24rem 0.6rem; border-radius:6px; letter-spacing:0.06em; }
 .etapa.cond .etapa-h .e-day { background:var(--accent); }
 .etapa-h h4 { font-family:var(--head); font-weight:600; font-size:0.98rem; }
-.etapa-h .e-q { font-size:0.8rem; color:var(--soft); width:100%; max-width:70em; }
-.wa { position:relative; background:#f7f8f5; border:1px solid var(--line2); border-left:3px solid var(--accent); border-radius:0 12px 12px 12px; padding:0.85rem 1.05rem 0.9rem; margin:0.75rem 0; font-size:0.9rem; line-height:1.6; max-width:56em; }
+.etapa-h .e-q { font-size:0.78rem; color:var(--soft); width:100%; max-width:66em; }
+.wa { position:relative; background:#f7f8f5; border:1px solid var(--line2); border-left:3px solid var(--accent); border-radius:0 12px 12px 12px; padding:0.8rem 1rem 0.85rem; margin:0.7rem 0; font-size:0.9rem; line-height:1.55; max-width:54em; }
 .wa.roteiro { border-left-color:var(--ok); background:#f5f8f4; }
 .wa.thread { margin-left:2rem; }
-.wa.thread::before { content:""; position:absolute; left:-1.35rem; top:-0.85rem; height:2.1rem; width:1rem; border-left:2px dashed var(--line2); border-bottom:2px dashed var(--line2); border-radius:0 0 0 9px; }
-.wa .ramo { display:block; font-family:var(--mono); font-size:0.6rem; letter-spacing:0.09em; color:var(--ok); margin-bottom:0.35rem; padding-right:5rem; }
-.wa .wa-label { font-family:var(--mono); font-size:0.58rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--accent-dark); display:block; margin-bottom:0.45rem; padding-right:5rem; }
+.wa.thread::before { content:""; position:absolute; left:-1.35rem; top:-0.8rem; height:2rem; width:1rem; border-left:2px dashed var(--line2); border-bottom:2px dashed var(--line2); border-radius:0 0 0 9px; }
+.wa .ramo { display:block; font-family:var(--mono); font-size:0.6rem; letter-spacing:0.09em; color:var(--ok); margin-bottom:0.3rem; padding-right:5rem; }
+.wa .wa-label { font-family:var(--mono); font-size:0.58rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--accent-dark); display:block; margin-bottom:0.4rem; padding-right:5rem; }
 .wa.roteiro .wa-label { color:var(--ok); }
 .wa .wa-quando { font-size:0.76rem; color:var(--soft); display:block; margin-bottom:0.5rem; padding-right:5rem; }
 .wa .wa-body { white-space:pre-line; word-break:break-word; }
 .wa .wa-body .tok { color:var(--accent-dark); background:var(--accent-bg); border-radius:4px; padding:0 0.2rem; font-family:var(--mono); font-size:0.8rem; }
-.wa button.cp { position:absolute; top:0.55rem; right:0.6rem; font-family:var(--mono); font-size:0.6rem; letter-spacing:0.05em; color:var(--muted); background:var(--surface); border:1px solid var(--line2); border-radius:6px; padding:0.2rem 0.55rem; cursor:pointer; }
+.wa button.cp { position:absolute; top:0.5rem; right:0.55rem; font-family:var(--mono); font-size:0.6rem; letter-spacing:0.05em; color:var(--muted); background:var(--surface); border:1px solid var(--line2); border-radius:6px; padding:0.2rem 0.55rem; cursor:pointer; }
 .wa button.cp:hover { color:var(--accent-dark); border-color:var(--accent-line); }
 .wa button.cp.done { color:var(--ok); border-color:#c9e3d4; }
-.builder { background:var(--surface); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); overflow:hidden; margin:1.2rem 0; }
+.builder { background:var(--surface); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); overflow:hidden; margin:1.1rem 0; }
 .builder .b-head { padding:0.85rem 1.25rem; background:#fafbfc; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:0.7rem; flex-wrap:wrap; }
 .builder .b-head h4 { font-family:var(--head); font-weight:700; font-size:1.02rem; }
 .builder .b-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:0.7rem; padding:1rem 1.25rem 0.4rem; }
 .builder label.fld { display:block; font-family:var(--mono); font-size:0.58rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--soft); }
+.builder label.fld.wide { grid-column:1/-1; }
 .builder select, .builder input { width:100%; margin-top:0.3rem; font-family:var(--body); font-size:0.88rem; color:var(--ink); background:var(--bg); border:1px solid var(--line2); border-radius:9px; padding:0.5rem 0.65rem; }
 .builder select:focus, .builder input:focus { outline:2px solid var(--accent-line); border-color:var(--accent); }
-.builder .b-inputs { display:grid; grid-template-columns:repeat(3,1fr); gap:0.7rem; padding:0.5rem 1.25rem 0.9rem; }
+.builder .b-inputs { display:grid; grid-template-columns:repeat(3,1fr); gap:0.7rem; padding:0.5rem 1.25rem 0.5rem; }
 .builder .b-inputs .vazio { font-size:0.8rem; color:var(--soft); padding-top:0.4rem; }
-.builder .b-prev { padding:0 1.25rem 1.15rem; }
+.cond-chips { display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:0.5rem; }
+.cond-chips .lbl { width:100%; font-family:var(--mono); font-size:0.56rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--soft); }
+.cond-chips .chip { font-family:var(--body); font-size:0.75rem; text-align:left; color:var(--ink); background:var(--bg); border:1px solid var(--line2); border-radius:8px; padding:0.32rem 0.55rem; cursor:pointer; line-height:1.3; }
+.cond-chips .chip:hover { border-color:var(--accent); color:var(--accent-dark); background:var(--accent-bg); }
+.builder .b-prev { padding:0.4rem 1.25rem 1.1rem; }
 .builder .b-actions { display:flex; align-items:center; gap:0.7rem; padding:0 1.25rem 1.2rem; flex-wrap:wrap; }
 .builder .b-copy { font-family:var(--head); font-weight:700; font-size:0.85rem; letter-spacing:0.02em; color:#fff; background:var(--accent); border:none; border-radius:10px; padding:0.6rem 1.3rem; cursor:pointer; }
 .builder .b-copy:hover { background:var(--accent-dark); }
 .builder .b-copy.done { background:var(--ok); }
 .builder .b-limpar { font-family:var(--mono); font-size:0.66rem; color:var(--soft); background:none; border:1px solid var(--line2); border-radius:8px; padding:0.45rem 0.8rem; cursor:pointer; }
-.builder .b-hint { font-size:0.78rem; color:var(--soft); }
+.builder .b-hint { font-size:0.76rem; color:var(--soft); }
+footer { margin-top:3rem; padding-top:1.1rem; border-top:1px solid var(--line); font-family:var(--mono); font-size:0.66rem; color:var(--soft); display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; }
 @media (max-width:1100px) {
   .layout { grid-template-columns:1fr; gap:1rem; }
   nav.toc { position:static; display:flex; flex-wrap:wrap; gap:0.15rem 0.5rem; border:1px solid var(--line); background:var(--surface); border-radius:12px; padding:0.7rem 0.8rem; }
   nav.toc .t-label { width:100%; }
+  nav.toc a + a { margin-top:0; }
   .builder .b-grid, .builder .b-inputs { grid-template-columns:repeat(2,1fr); }
 }
 @media (max-width:720px) {
@@ -150,7 +157,7 @@ table.tbl tr:last-child td { border-bottom:none; }
     <main>
       <section id="s1">
         <div class="sec-head"><span class="num">01</span><h2>Montagem da mensagem</h2></div>
-        <p class="lead">Escolhe a família, a etapa e a versão. Preenche os campos que aparecerem (uma vez só: a central lembra e preenche o documento inteiro). Campo vazio fica como <span class="copy">[campo]</span> pra não sair errado. Na etapa <strong>Envio de conteúdo</strong>, você escolhe o material e a mensagem já sai com a chamada e o link.</p>
+        <p class="lead">Escolhe família, etapa e versão. Preenche os campos e a mensagem sai pronta pra copiar. Campo vazio fica como <span class="copy">[campo]</span>. No campo <strong>Condição</strong> aparecem sugestões prontas baseadas nos planos do ClubPetro; o número (desconto ou prazo) é o que o Premoli liberar.</p>
 
         <div class="builder" id="montador">
           <div class="b-head"><h4>Monta a sua mensagem</h4><span class="pill hot" id="b-tag">WhatsApp</span></div>
@@ -166,186 +173,198 @@ table.tbl tr:last-child td { border-bottom:none; }
           <div class="b-actions">
             <button class="b-copy" id="b-copy">Copiar mensagem</button>
             <button class="b-limpar" id="b-limpar">limpar campos</button>
-            <span class="b-hint">Os campos valem pro documento todo e ficam salvos neste navegador.</span>
+            <span class="b-hint">Os campos ficam salvos neste navegador e valem pro documento todo.</span>
           </div>
         </div>
       </section>
 
       <section id="s2">
         <div class="sec-head"><span class="num">02</span><h2>Segmentação Valor</h2></div>
-        <div class="fam-head"><span class="fam-badge">VALOR</span><span class="fam-share">~41% das perdas · Processo decisório complexo · Timing inadequado · Produto</span></div>
-        <p class="lead">Ele disse "agora não", não "não": reabre pela ponta solta, prova com gente igual e entrega um caminho único na proposta final.</p>
+        <div class="fam-head"><span class="fam-badge">VALOR</span><span class="fam-share">~41% · Processo decisório complexo · Timing inadequado · Produto</span></div>
+        <p class="lead">Ele disse "agora não". Reabre pela ponta solta, prova com gente igual, e fecha com um caminho só.</p>
         <div class="etapas" data-fam="valor"></div>
       </section>
 
       <section id="s3">
         <div class="sec-head"><span class="num">03</span><h2>Segmentação Dinheiro</h2></div>
-        <div class="fam-head"><span class="fam-badge">DINHEIRO</span><span class="fam-share">~17% das perdas · Falta de Budget · Contrato extenso · Mensalidade</span></div>
-        <p class="lead">A conta não fechou: aqui se fala a língua do caixa. A novidade dessa família é a solução modular: começar só com um módulo de resgate e crescer quando o resultado aparecer. Nunca desconto solto.</p>
+        <div class="fam-head"><span class="fam-badge">DINHEIRO</span><span class="fam-share">~17% · Falta de Budget · Contrato extenso · Mensalidade</span></div>
+        <p class="lead">A conta não fechou. Fala a língua do caixa: começar menor por um plano enxuto e crescer com o resultado, nunca desconto solto.</p>
         <div class="etapas" data-fam="dinheiro"></div>
       </section>
 
       <section id="s4">
         <div class="sec-head"><span class="num">04</span><h2>Segmentação Mudança</h2></div>
-        <div class="fam-head"><span class="fam-badge">MUDANÇA</span><span class="fam-share">~20% das perdas · Implantação · Falta de estrutura · Resistência à tecnologia · Medo da implementação</span></div>
-        <p class="lead">O medo é do time e da implantação: admite o esforço primeiro, mostra o amparo e gente igual usando.</p>
+        <div class="fam-head"><span class="fam-badge">MUDANÇA</span><span class="fam-share">~20% · Implantação · Falta de estrutura · Resistência à tecnologia · Medo</span></div>
+        <p class="lead">O medo é do time. Admite o esforço primeiro, mostra o amparo e gente igual usando.</p>
         <div class="etapas" data-fam="mudanca"></div>
       </section>
 
       <section id="s5">
         <div class="sec-head"><span class="num">05</span><h2>Segmentação Espera</h2></div>
-        <div class="fam-head"><span class="fam-badge dark">ESPERA</span><span class="fam-share">~18% das perdas · Integração ERP · Smart POS · Apps dos distribuidores · Concorrência · Funcionalidades · App</span></div>
-        <p class="lead">Travado por evento, não por argumento: presença leve, registro da trava e o bote guardado pro gatilho. Antes do primeiro contato, confere se o sistema dele já entrou em <a href="https://www.clubpetro.com/integracoes" style="color:var(--accent-dark)">clubpetro.com/integracoes</a>.</p>
+        <div class="fam-head"><span class="fam-badge dark">ESPERA</span><span class="fam-share">~18% · Integração ERP · Smart POS · Apps · Concorrência · App</span></div>
+        <p class="lead">Travado por evento, não por argumento. Presença leve, registra a trava e guarda o bote pro gatilho. Antes do 1º contato, confere <a href="https://www.clubpetro.com/integracoes" style="color:var(--accent-dark)">clubpetro.com/integracoes</a>.</p>
         <div class="etapas" data-fam="espera"></div>
         <div class="note"><span class="n-label">Pedido de indicação</span>
-        Quando a cadência termina com um "não" educado ou depois de contato real sem avanço, o pedido de indicação está no montador, família <strong>Indicação</strong>: 4 versões conforme o desfecho, sempre 2 nomes, de fora da praça dele, com o esforço do seu lado.</div>
+        No fim da cadência, o pedido de indicação está no montador, família <strong>Indicação</strong>: 4 versões conforme o desfecho, sempre 2 nomes de fora da praça dele.</div>
       </section>
 
       <section id="s6">
         <div class="sec-head"><span class="num">06</span><h2>Nosso jeito de falar</h2></div>
-        <p class="lead">Quem fala é o Moises, <strong>uma pessoa, não uma empresa</strong>: mesmo nome, mesmo número, mesma foto, do primeiro contato ao último. Tom de consultor conhecido que aparece com coisa útil: próximo, direto, sem pressão.</p>
+        <p class="lead">Quem fala é o Moises, <strong>uma pessoa, não uma empresa</strong>: mesmo nome, número e foto do começo ao fim. Tom de consultor conhecido que aparece com coisa útil.</p>
         <div class="tone">
           <div class="t-col yes"><h4>Sempre</h4><ul>
-            <li><strong>Curto.</strong> 3 a 5 linhas. Se não cabe na tela do celular sem rolar, não é WhatsApp. Uma ideia por mensagem, um pedido por mensagem.</li>
-            <li><strong>Primeira pessoa.</strong> "Eu lembrei", "eu recalculei", "eu anotei". Você assina o que manda e cumpre o que promete.</li>
-            <li><strong>A dor antes do produto.</strong> Margem, fiscalização, cliente que não volta. O ClubPetro entra como resposta, na segunda metade da conversa.</li>
-            <li><strong>Nome e número na prova.</strong> "O Posto Líder cresceu 37% em 2 meses", nunca "nossos clientes têm ótimos resultados".</li>
-            <li><strong>Honestidade desarmante.</strong> Admitir o que dá trabalho, o que ainda não integra, o que não faz sentido pra ele agora.</li>
-            <li><strong>Porta aberta de verdade.</strong> "Me diz 'agora não' que eu respeito" é frase de trabalho. E quando ele diz, a gente para.</li>
-            <li><strong>Horário de gente.</strong> Terça a quinta, das 9h às 11h ou das 14h às 16h.</li>
+            <li><strong>Curto.</strong> 3 a 5 linhas, cabe na tela sem rolar. Uma ideia e um pedido por mensagem.</li>
+            <li><strong>Primeira pessoa.</strong> "Eu lembrei", "eu recalculei". Você assina e cumpre o que promete.</li>
+            <li><strong>A dor antes do produto.</strong> O ClubPetro entra como resposta, na segunda metade da conversa.</li>
+            <li><strong>Prova com nome e número.</strong> "Cresceu 37% em 2 meses", nunca "ótimos resultados".</li>
+            <li><strong>Honestidade.</strong> Admitir o que dá trabalho e o que não faz sentido pra ele agora.</li>
+            <li><strong>Porta aberta.</strong> "Me diz 'agora não' que eu respeito", e cumprir.</li>
           </ul></div>
           <div class="t-col no"><h4>Nunca</h4><ul>
-            <li><strong>"Só passando pra saber se viu minha mensagem."</strong> Toque sem conteúdo novo é cobrança, e cobrança queima o número.</li>
-            <li><strong>Parecer disparo.</strong> Saudação genérica, textão institucional, imagem promocional ou link antes de qualquer conversa.</li>
-            <li><strong>Pressão falsa.</strong> "Última chance", "só hoje". A nossa urgência tem motivo verificável e data real, aprovados pelo comercial.</li>
-            <li><strong>Desconto como abertura.</strong> Condição só na proposta final, e desenhada pra objeção dele.</li>
-            <li><strong>Falar mal de concorrente.</strong> Quem assinou com outro fez uma escolha. O respeito de hoje é a porta da renovação.</li>
-            <li><strong>Duas mensagens novas no mesmo dia sem resposta.</strong> O follow-up é 1 linha, na manhã seguinte, no mesmo assunto. Depois, silêncio até a próxima etapa.</li>
+            <li><strong>"Só passando pra ver se viu."</strong> Toque sem novidade é cobrança, e cobrança queima.</li>
+            <li><strong>Parecer disparo.</strong> Saudação genérica, textão, imagem ou link antes de conversar.</li>
+            <li><strong>Pressão falsa.</strong> "Última chance", "só hoje". Urgência só com motivo e data reais.</li>
+            <li><strong>Desconto na abertura.</strong> Condição só na proposta final, desenhada pra objeção dele.</li>
+            <li><strong>Falar mal de concorrente.</strong> O respeito de hoje é a porta da renovação.</li>
+            <li><strong>Duas mensagens novas no mesmo dia.</strong> Sem resposta, 1 linha na manhã seguinte, e só.</li>
           </ul></div>
         </div>
 
         <h3 class="sub-h">As situações e as saídas</h3>
         <div class="tbl-wrap"><table class="tbl">
-          <thead><tr><th style="width:17%">Situação</th><th style="width:36%">O que você pode falar</th><th style="width:24%">O que evitar</th><th>Conteúdo que apoia</th></tr></thead>
+          <thead><tr><th style="width:19%">Situação</th><th style="width:39%">O que você pode falar</th><th>O que evitar</th></tr></thead>
           <tbody>
-            <tr><td><strong>"Agora não é o momento"</strong></td><td>Validar e pedir a data: "justo. Quando faz sentido eu te procurar de novo? Anoto aqui e cumpro." Se couber: "só lembra que o cliente não espera a nossa hora, né?"</td><td>Rebater com argumento novo na hora, ou antecipar condição pra forçar o momento.</td><td>Os 9 cases (o que os iguais fizeram enquanto esperavam).</td></tr>
-            <tr><td><strong>Ele pede desconto</strong></td><td>"Desconto eu não tenho aqui comigo. O que eu tenho é a solução modular: começar menor, só com um módulo, e crescer quando o resultado aparecer. Quer ver essa conta?"</td><td>Prometer valor, negociar preço no WhatsApp, inventar condição não aprovada.</td><td>Aulão (a conta por modelo).</td></tr>
-            <tr><td><strong>Elogia e some</strong></td><td>Emenda com prova e pergunta pequena: "que bom que fez sentido. Posso te mandar o case do posto parecido com o seu? 3 minutos."</td><td>"Viu minha mensagem?" e qualquer cobrança.</td><td>O case mais parecido com o posto dele.</td></tr>
-            <tr><td><strong>"O vizinho baixou o preço"</strong></td><td>"Briga de centavo os dois perdem. Quem sai dela é quem segura o cliente que já abastece com você. Posso te mostrar como a Rede Império fez isso em plena guerra de preço?"</td><td>Sugerir acompanhar o preço, ou minimizar a dor.</td><td>Material da guerra de preços · case Império.</td></tr>
-            <tr><td><strong>Reclama da ClubPetro</strong></td><td>Ouvir até o fim, agradecer e registrar: "isso é importante e eu vou levar pra dentro. Posso te dar um retorno?" Sobe pro Guilherme no mesmo dia.</td><td>Rebater defendendo, ou prometer correção que você não controla.</td><td>Nenhum. Conteúdo em cima de reclamação parece surdez.</td></tr>
-            <tr><td><strong>"Fechei com outra ferramenta"</strong></td><td>"Boa escolha, o que importa é resolver. O que pesou pra ela?" Registrar ferramenta e data no card: é a janela de renovação de amanhã.</td><td>Comparar na hora, falar mal, mandar oferta em cima da assinatura.</td><td>Nenhum agora. Novidades por trimestre depois.</td></tr>
-            <tr><td><strong>Ele pede material</strong></td><td>Mandar UM conteúdo certo (etapa Envio de conteúdo da família) e, se ele responder, emendar o próximo passo.</td><td>Despejar 3 links de uma vez.</td><td>O envio de conteúdo da família dele.</td></tr>
-            <tr><td><strong>Ele pede pra parar</strong></td><td>"Fechado, [nome]. Palavra: não te procuro mais. Se um dia mudar, a porta está aberta. Obrigado pela franqueza." Aplica a tag no mesmo dia.</td><td>"Só mais uma coisinha", ou adiar a tag.</td><td>Nenhum. A tag <span class="copy">nao-contatar</span> é sagrada.</td></tr>
+            <tr><td><strong>"Agora não é o momento"</strong></td><td>"Justo. Quando faz sentido eu te procurar de novo? Anoto aqui e cumpro."</td><td>Rebater na hora, ou antecipar condição pra forçar.</td></tr>
+            <tr><td><strong>Pede desconto</strong></td><td>"Desconto eu não tenho aqui. O que tenho é começar menor, por um plano enxuto, e crescer com o resultado. Quer ver essa conta?"</td><td>Negociar preço no WhatsApp, prometer o que o Premoli não liberou.</td></tr>
+            <tr><td><strong>Elogia e some</strong></td><td>"Que bom que fez sentido. Posso te mandar o case do posto parecido com o seu? 3 minutos."</td><td>"Viu minha mensagem?" e qualquer cobrança.</td></tr>
+            <tr><td><strong>"Fechei com outra ferramenta"</strong></td><td>"Boa escolha, o que importa é resolver. O que pesou pra ela?" Registrar no card.</td><td>Comparar na hora, falar mal, mandar oferta em cima.</td></tr>
+            <tr><td><strong>Reclama da ClubPetro</strong></td><td>Ouvir, agradecer e registrar: "vou levar isso pra dentro. Posso te dar um retorno?" Sobe pro Guilherme.</td><td>Defender a empresa, prometer o que não controla.</td></tr>
+            <tr><td><strong>Pede pra parar</strong></td><td>"Fechado, [nome]. Não te procuro mais. Se um dia mudar, a porta está aberta." Aplica a tag no dia.</td><td>"Só mais uma coisinha", adiar a tag <span class="copy">nao-contatar</span>.</td></tr>
           </tbody>
         </table></div>
 
-        <p class="lead"><strong>A regra da emenda:</strong> mandou conteúdo e ele respondeu qualquer coisa, emenda o próximo passo na mesma conversa. Não respondeu, follow-up de 1 linha na manhã seguinte, e só um. <strong>E sempre:</strong> nota no card com as palavras dele; sem resposta, registra também.</p>
+        <p class="lead"><strong>A regra da emenda:</strong> respondeu, emenda o próximo passo na mesma conversa. Não respondeu, 1 linha na manhã seguinte, e só. <strong>Sempre:</strong> nota no card com as palavras dele, com resposta ou sem.</p>
         <div class="wa"><span class="wa-label">Enquete de rediagnóstico · quando a família parece errada</span><button class="cp">copiar</button><span class="wa-body">Pra eu não te encher com assunto errado, me responde só com um número. O que pesa mais aí hoje: 1 = até avalio, mas não é prioridade · 2 = o investimento não cabe agora · 3 = receio da implantação e do time · 4 = travado por sistema, ou fechei com outra ferramenta.</span></div>
       </section>
+
+      <footer>
+        <span>Central da Retomada · ClubPetro</span>
+        <span>Máquina Anti-Perda · uso interno</span>
+      </footer>
     </main>
   </div>
 </div>
 <script>
 var MSGS = {
   valor: { nome: "Valor", etapas: [
-    { id:"d2", dia:"REABERTURA · D+2", titulo:"A ponta solta", quando:"Uma pergunta que puxa a conversa inacabada. Nada de case, link ou convite ainda: o objetivo é uma resposta, qualquer resposta.", opts:[
-      { t:"Padrão · a pergunta seca", q:"O default da família. Melhor pra quem teve uma reunião boa e sumiu.", x:"Oi [nome], tudo bem? Moises aqui, da ClubPetro. Ficou uma ponta solta da nossa conversa que não me sai da cabeça: segurar o cliente que escolhe posto pelo centavo ainda está nos seus planos pra esse ano?" },
-      { t:"Pela notícia · a nota pública da ANP", q:"Pra lead ligado no mercado, ou quando a pergunta seca não combinar com o histórico dele.", x:"Oi [nome], Moises da ClubPetro. Viu que a nota do seu posto agora aparece no celular do motorista, no app novo da ANP? Reputação virou vitrine. Lembrei na hora da nossa conversa: quem segura o cliente é quem aparece bem nessa foto. Como o [posto] está se preparando pra isso?" },
-      { ramo:"SE ELE RESPONDER", t:"A sequência · case + compilado", q:"Emenda na mesma conversa, com a janela aberta.", x:"Te falo por que perguntei: o Posto Líder estava nessa mesma encruzilhada e cresceu 37% em 2 meses quando parou de brigar só no preço. Posso te mandar o compilado com os números de 9 postos? Leitura de 3 minutos." },
-      { ramo:"SE NÃO RESPONDER · MANHÃ SEGUINTE", t:"Follow-up de 1 linha", q:"Mesmo assunto, saída fácil. Nunca no mesmo dia. Depois dele, silêncio até a próxima etapa.", x:"Bom dia, [nome]. Só subindo aqui na sua caixa. Se a resposta for “agora não”, vale também: me diz que eu te procuro mais pra frente." }
+    { id:"d2", dia:"REABERTURA · D+2", titulo:"A ponta solta", quando:"Uma pergunta que reabre a conversa. Sem link ainda: o objetivo é uma resposta.", opts:[
+      { t:"Padrão · a pergunta", q:"Melhor pra quem teve uma reunião boa e sumiu.", x:"Oi [nome], tudo bem? Aqui é o Moises, da ClubPetro. Ficou uma ponta solta da nossa conversa que não me sai da cabeça: segurar o cliente que hoje escolhe posto pelo centavo ainda está nos seus planos pra esse ano?" },
+      { t:"Pela notícia · a nota da ANP", q:"Pra lead ligado no mercado.", x:"Oi [nome], Moises da ClubPetro. Viu que a nota do posto agora aparece no app da ANP, pro motorista ver? Reputação virou vitrine. Lembrei da nossa conversa na hora: quem segura o cliente é quem aparece bem nessa foto. Como o [posto] está nisso?" },
+      { ramo:"SE ELE RESPONDER", t:"A sequência · a prova", q:"Emenda na mesma conversa.", x:"Te explico por que puxei o assunto: um posto bem parecido com o seu cresceu 37% em 2 meses quando parou de brigar só no preço. Posso te mandar o resumo de 9 casos assim? 3 minutos de leitura." },
+      { ramo:"SE NÃO RESPONDER · MANHÃ SEGUINTE", t:"Follow-up de 1 linha", q:"Mesmo assunto, saída fácil. Nunca no mesmo dia.", x:"Bom dia, [nome]. Passando rapidinho aqui. Se for “agora não”, me diz que eu te procuro mais pra frente, sem problema." }
     ]},
-    { id:"d7", dia:"CONVITE PRO RAIO-X · D+7", titulo:"Ver funcionando", quando:"Vende a sala, não o produto: data concreta, vaga no nome dele.", opts:[
-      { t:"O convite", q:"", x:"[nome], [dia] às [hora] a gente abre o Raio-X ao vivo: análise de um posto real na tela, com um dono de posto contando o que mudou na operação dele. Não é apresentação de produto. São 30 minutos, e eu reservei uma vaga no seu nome. Posso te mandar o link?" },
-      { ramo:"SE ELE CONFIRMAR · VÉSPERA", t:"Lembrete da véspera", q:"Reduz o não comparecimento.", x:"Fechado, [nome]. Amanhã às [hora] te espero lá. Vou estar no chat: se quiser, me manda sua pergunta antes que eu faço ela chegar na conversa." }
+    { id:"d7", dia:"CONVITE PRO RAIO-X · D+7", titulo:"Ver funcionando", quando:"Vende a sala, não o produto.", opts:[
+      { t:"O convite", q:"", x:"[nome], toda terça a gente abre o Raio-X ao vivo: um posto de verdade analisado na tela, com o dono contando o que mudou. Não é reunião de vendas, são 30 minutos. Separo uma vaga no seu nome pra essa semana?" },
+      { ramo:"SE ELE CONFIRMAR · VÉSPERA", t:"Lembrete da véspera", q:"Reduz o não comparecimento.", x:"Fechado, [nome]. Amanhã às [hora] te espero lá. Se tiver uma dúvida específica, me manda antes que eu faço ela chegar na conversa." }
     ]},
-    { id:"lig", dia:"LIGAÇÃO DE CONTEXTO · D+15", titulo:"Roteiro", quando:"Não é pitch. Três perguntas, pausa depois de cada resposta, e fecho com UM caminho só. Quem participou do Raio-X vira ligação quente no dia seguinte.", roteiro:true, opts:[
-      { t:"Roteiro da ligação", q:"", x:"Abertura: “Oi [nome], Moises da ClubPetro. Não é venda, prometo: ligação de contexto, 5 minutos.”\n1. O que pesou: “na época você me falou que [motivo]. Como está isso hoje?”\n2. O que mudou: “com a margem virando assunto de fiscal e a nota do posto aparecendo em app, mudou algo na sua cabeça sobre segurar cliente?”\n3. O que destrava: “o que precisaria ser verdade aí no [posto] pra isso virar prioridade?”\nFecho, um caminho só: “pelo que você me contou, eu começaria só pelo [modulo], com implantação assistida. Te mando a conta pronta ainda hoje?”\nDepois: nota no card com as palavras dele." }
+    { id:"lig", dia:"LIGAÇÃO DE CONTEXTO · D+15", titulo:"Roteiro", quando:"Não é pitch. Três perguntas, pausa em cada uma, e um caminho só no fim.", roteiro:true, opts:[
+      { t:"Roteiro da ligação", q:"", x:"Abertura: “Oi [nome], Moises da ClubPetro. Não é venda: ligação de contexto, 5 minutos.”\n1. O que pesou: “na época você me falou que [motivo]. Como está isso hoje?”\n2. O que mudou: “com a margem virando assunto de fiscal e a nota do posto no app, mudou algo pra você?”\n3. O que destrava: “o que precisaria ser verdade aí no [posto] pra virar prioridade?”\nFecho, um caminho só: “pelo que você me contou, eu começaria só pelo [modulo], com implantação assistida. Te mando a conta hoje?”\nDepois: nota no card com as palavras dele." }
     ]},
-    { id:"d25", dia:"PROPOSTA FINAL · D+25", titulo:"Decisão pronta", quando:"Avisa que é a última mensagem, entrega a condição desenhada pra objeção dele e um caminho de 20 minutos.", cond:true, opts:[
-      { t:"A condição, com validade", q:"", x:"[nome], essa é a última mensagem que te mando por agora, prometo. Antes de sair do seu pé: sua análise continua pronta aqui e o comercial recalculou a proposta pro seu cenário de hoje. [condição], válida até [data], porque depois a agenda de implantação do mês fecha. São 20 minutos pra você olhar o número e me dizer sim ou não. Topa?" }
+    { id:"d25", dia:"PROPOSTA FINAL · D+25", titulo:"Decisão pronta", quando:"Última mensagem. Uma condição pra objeção dele, com validade real.", cond:true, opts:[
+      { t:"A condição, com validade", q:"", x:"[nome], essa é a última mensagem que te mando por agora. Seu diagnóstico continua pronto aqui e o comercial recalculou a proposta pro seu momento: [condição], válida até [data]. São 20 minutos pra você olhar o número e me dar um sim ou não. Topa?" }
     ]},
-    { id:"lib", dia:"ENVIO DE CONTEÚDO", titulo:"Escolhe o material, a mensagem sai pronta", quando:"A chamada já vem linkada ao que a gente entrega. Um por vez; se ele responder, emenda.", opts:[
-      { t:"Os 9 cases · puxando o motivo", q:"Usa o gancho da última conversa. Preenche o campo do motivo.", x:"Oi [nome], tudo bem? Moises, da ClubPetro. Da última vez a gente parou em [motivo], e eu lembrei de você hoje: separei uma leitura de 3 minutos com 9 postos que estavam nessa mesma encruzilhada e o que mudou depois, com números. Vale a olhada: https://blog.clubpetro.com/fidelizacao-em-postos-de-combustiveis-resultados-reais-de-quem-ja-fez/" },
-      { t:"Case Império · guerra de preço", q:"Pra lead de praça briguenta.", x:"[nome], esse case tem a cara da sua praça: posto aberto em plena guerra de preço que foi de 57% pra 87% de fidelização em 4 meses. Vale ver como ele recuperou o cliente sumido: https://blog.clubpetro.com/fidelicash-gestao-de-metas-aumentam-indice-fidelidade-rede-imperio-em-4-meses/" },
-      { t:"Aulão · qual modelo compensa", q:"Pro lead analítico que quer entender antes de conversar.", x:"[nome], aquela dúvida de qual modelo compensa (cashback, pontos, desconto ou roleta)? O nosso CEO abriu a conta de cada um nesse aulão. Assiste quando der: https://www.clubpetro.com/ensina/guia-pratico-da-fidelizacao-qual-o-melhor-modelo-para-lucrar-no-seu-posto" },
-      { t:"Notícia · a nota pública da ANP", q:"Reaquece conversa fria sem falar de produto.", x:"[nome], saiu essa e lembrei de você: a nota do seu posto agora aparece no app da ANP pro motorista. Reputação virou vitrine. Vale conferir como funciona: https://www.seudinheiro.com/2026/economia/motoristas-podem-conferir-qualidade-postos-de-combustivel-com-novo-app-anp-avalia-estabelecimentos-jvka/" }
+    { id:"lib", dia:"ENVIO DE CONTEÚDO", titulo:"Escolhe o material, a mensagem sai pronta", quando:"Chamada linkada ao conteúdo. Um por vez.", opts:[
+      { t:"Os 9 casos · puxando o motivo", q:"Preenche o campo do motivo.", x:"Oi [nome], tudo bem? Da última vez a gente parou em [motivo], e eu lembrei de você: 9 postos que estavam nessa mesma encruzilhada e o que mudou depois, com número. 3 minutos: https://blog.clubpetro.com/fidelizacao-em-postos-de-combustiveis-resultados-reais-de-quem-ja-fez/" },
+      { t:"Case Império · guerra de preço", q:"Pra praça briguenta.", x:"[nome], esse case tem a cara da sua praça: posto aberto em plena guerra de preço que foi de 57% pra 87% de fidelização em 4 meses. Vale ver como: https://blog.clubpetro.com/fidelicash-gestao-de-metas-aumentam-indice-fidelidade-rede-imperio-em-4-meses/" },
+      { t:"Aulão · qual modelo compensa", q:"Pro lead analítico.", x:"[nome], aquela dúvida de qual modelo compensa (cashback, pontos, desconto ou roleta)? O nosso CEO abriu a conta de cada um nesse aulão: https://www.clubpetro.com/ensina/guia-pratico-da-fidelizacao-qual-o-melhor-modelo-para-lucrar-no-seu-posto" },
+      { t:"Notícia · a nota da ANP", q:"Reaquece conversa fria.", x:"[nome], saiu essa e lembrei de você: a nota do posto agora aparece no app da ANP pro motorista. Reputação virou vitrine: https://www.seudinheiro.com/2026/economia/motoristas-podem-conferir-qualidade-postos-de-combustivel-com-novo-app-anp-avalia-estabelecimentos-jvka/" }
     ]}
   ]},
   dinheiro: { nome: "Dinheiro", etapas: [
-    { id:"d2", dia:"REABERTURA · D+2", titulo:"A conta mudou de tamanho", quando:"Reconhece a objeção sem drama e traz a única novidade que interessa: a solução agora é modular.", opts:[
-      { t:"Padrão · a solução modular", q:"O default: a novidade concreta do começo menor.", x:"Oi [nome], Moises da ClubPetro. Quando a gente conversou, a conta não fechou pro momento do posto, e eu entendi. Só que ela mudou de tamanho: a solução agora é modular, dá pra começar só com um módulo de resgate e ir somando quando o resultado aparecer. Recalculei pro seu volume. Posso te mostrar essa conta em 2 linhas?" },
-      { t:"Pela margem do trimestre", q:"Pra quando o preço estiver balançando na semana: entra pela dor do caixa.", x:"Oi [nome], Moises da ClubPetro. Estoque comprado caro, bomba caindo e a ANP de olho na margem: o trimestre não perdoou ninguém. Nessa maré, o cliente que volta vale mais que a briga de centavo. Posso te mostrar a conta de reter em vez de descontar?" },
-      { ramo:"SE ELE RESPONDER", t:"A sequência · o case de margem", q:"Vai de número, não de discurso.", x:"Olha um número do seu mundo: a Rede Fialla subiu 30% a margem em 4 meses focando no cliente que já era dela. Retenção paga rápido porque não é aquisição, é aproveitar quem já passa na sua pista. Quer que eu faça essa conta no seu porte?" },
-      { ramo:"SE NÃO RESPONDER · MANHÃ SEGUINTE", t:"Follow-up de 1 linha", q:"", x:"Bom dia, [nome]. Aquela conta segue de pé aqui. Se não for a hora, me diz “depois” que eu guardo ela." }
+    { id:"d2", dia:"REABERTURA · D+2", titulo:"Dá pra começar menor", quando:"Reconhece a objeção e traz a novidade: começar por um plano enxuto.", opts:[
+      { t:"Padrão · começar enxuto", q:"O default: a novidade do começo menor.", x:"Oi [nome], Moises da ClubPetro. Quando a gente falou, a conta não fechou pro momento, e eu entendi. Só que mudou: dá pra começar pelo plano mais enxuto, com um módulo de resgate só, e subir quando o resultado aparecer. Recalculei pro seu volume. Te mostro em 2 linhas?" },
+      { t:"Pela margem do trimestre", q:"Quando o preço estiver balançando na semana.", x:"Oi [nome], Moises da ClubPetro. Estoque caro, preço caindo e a ANP de olho na margem: o trimestre apertou todo mundo. Nessa maré, o cliente que volta vale mais que a briga de centavo. Posso te mostrar a conta de reter em vez de descontar?" },
+      { ramo:"SE ELE RESPONDER", t:"A sequência · o case de margem", q:"Vai de número, não de discurso.", x:"Um número do seu mundo: a Rede Fialla subiu 30% de margem em 4 meses focando em quem já era cliente. Retenção paga rápido porque é aproveitar quem já passa na sua pista. Faço essa conta no seu porte?" },
+      { ramo:"SE NÃO RESPONDER · MANHÃ SEGUINTE", t:"Follow-up de 1 linha", q:"", x:"Bom dia, [nome]. Aquela conta segue de pé aqui. Se não for a hora, me diz “depois” que eu guardo." }
     ]},
-    { id:"d7", dia:"CONVITE PRO RAIO-X · D+7", titulo:"A conta aberta", quando:"Pra essa família o Raio-X não é inspiração: é número rodando na tela.", opts:[
-      { t:"O convite", q:"", x:"[nome], [dia] às [hora] tem o Raio-X ao vivo, e o motivo de eu te chamar é um só: o especialista abre a conta de um posto do seu porte na tela. Quanto entra, quanto volta, em quanto tempo se paga. Melhor que planilha minha é número rodando. Reservei sua vaga. Posso te mandar o link?" }
+    { id:"d7", dia:"CONVITE PRO RAIO-X · D+7", titulo:"A conta aberta", quando:"Aqui o Raio-X é número rodando, não inspiração.", opts:[
+      { t:"O convite", q:"", x:"[nome], toda terça o Raio-X ao vivo abre a conta de um posto do seu porte na tela: quanto entra, quanto volta, em quanto tempo se paga. Melhor que planilha minha é número rodando. Reservo sua vaga?" }
     ]},
-    { id:"lig", dia:"LIGAÇÃO DE CONTEXTO · D+15", titulo:"Roteiro", quando:"Preço quase sempre esconde outra coisa. A missão: separar “não cabe” de “não é prioridade”, sem justificar preço com monólogo.", roteiro:true, opts:[
-      { t:"Roteiro da ligação", q:"", x:"Abertura: “Oi [nome], Moises da ClubPetro. Ligação rápida, e não é cobrança: quero entender seu cenário, só isso.”\n1. Clarificar: “quando você falou que não cabia, era o orçamento desse ano ou o momento do posto em geral?”\n2. O que libera: “o que precisaria aparecer no caixa, ou sair da frente, pra esse investimento entrar?”\n3. Teste da metade: “se a entrada fosse a metade, a conversa mudava? Ou o assunto é outro?”\nFecho, um caminho só: “eu começaria pela solução modular, com um módulo de resgate só, [condição], e a gente só fala de crescer quando o resultado estiver no seu caixa. Te mando o número hoje?”\nDepois: anota a data do orçamento no card. Ela vira o gatilho da retomada certa." }
+    { id:"lig", dia:"LIGAÇÃO DE CONTEXTO · D+15", titulo:"Roteiro", quando:"Preço quase sempre esconde outra coisa. Separar “não cabe” de “não é prioridade”.", roteiro:true, opts:[
+      { t:"Roteiro da ligação", q:"", x:"Abertura: “Oi [nome], Moises da ClubPetro. Ligação rápida, não é cobrança: quero entender seu cenário.”\n1. Clarificar: “quando você falou que não cabia, era o orçamento do ano ou o momento do posto?”\n2. O que libera: “o que precisaria aparecer no caixa pra esse investimento entrar?”\n3. Teste do começo menor: “se desse pra começar por um módulo só, a conversa mudava?”\nFecho, um caminho só: “eu começaria pelo plano Comum, [condição], e a gente só fala de subir quando o resultado estiver no caixa. Te mando o número hoje?”\nDepois: anota a data do orçamento no card. Vira o gatilho." }
     ]},
-    { id:"d25", dia:"PROPOSTA FINAL · D+25", titulo:"Entrada menor", quando:"A condição responde a objeção original: não é o produto mais barato, é o jeito de entrar sem apostar o caixa.", cond:true, opts:[
-      { t:"A condição, com validade", q:"", x:"[nome], última mensagem por agora, prometo. O que eu consegui pro seu caso: entrada pela solução modular com [condição], começando só com um módulo de resgate e subindo de plano quando o resultado estiver no caixa. Vale até [data]. São 15 minutos pra você decidir com o número na frente. Fechamos?" }
+    { id:"d25", dia:"PROPOSTA FINAL · D+25", titulo:"Entrada menor", quando:"A condição responde a objeção: entrar sem apostar o caixa.", cond:true, opts:[
+      { t:"A condição, com validade", q:"", x:"[nome], última mensagem por agora. O que consegui pro seu caso: [condição], válida até [data]. É o jeito de entrar sem apostar o caixa e subir quando o resultado aparecer. São 15 minutos pra decidir com o número na frente. Fechamos?" }
     ]},
-    { id:"lib", dia:"ENVIO DE CONTEÚDO", titulo:"Escolhe o material, a mensagem sai pronta", quando:"A chamada já vem linkada ao que a gente entrega. Um por vez; se ele responder, emenda.", opts:[
-      { t:"Material da guerra de preços · puxando o motivo", q:"Usa o gancho da última conversa. Preenche o campo do motivo.", x:"Oi [nome], Moises da ClubPetro. Da última vez a gente parou em [motivo]. Separei o material que eu mais mando pra dono de posto espremido na margem: como usar os seus próprios dados pra sair da briga de centavo. Baixa direto: https://www.clubpetro.com/materiais/fuja-da-guerra-de-precos-usando-dados-do-seu-posto-de-combustiveis" },
-      { t:"Artigo · a conta do cashback", q:"O número da Bain pronto pra conversa de custo.", x:"[nome], o artigo daquela conta: por que o crédito acumulado força o cliente a voltar, com o número da Bain na mesa (reter 5% a mais mexe no lucro entre 25% e 95%). Vale entender a mecânica: https://blog.clubpetro.com/cashback-posto-de-combustivel/" },
-      { t:"Case Fialla · margem", q:"O único case público com resultado direto em margem.", x:"[nome], único case que eu conheço com resultado direto em margem, não só em volume: a Rede Fialla subiu 30% em 4 meses olhando pro cliente que já era dela. Vale ver como: https://www.clubpetro.com/cases/rede-fialla" },
-      { t:"Guia · gestão financeira do posto", q:"Quando ele abre o jogo do financeiro.", x:"[nome], já que o assunto foi caixa: esse guia mostra DRE por produto, capital de giro e os 3% a 8% de margem que costumam estar escondidos em despesa. Sem cadastro: https://blog.clubpetro.com/gestao-financeira/" }
+    { id:"lib", dia:"ENVIO DE CONTEÚDO", titulo:"Escolhe o material, a mensagem sai pronta", quando:"Chamada linkada ao conteúdo. Um por vez.", opts:[
+      { t:"Material da guerra de preços · puxando o motivo", q:"Preenche o campo do motivo.", x:"Oi [nome], Moises da ClubPetro. Da última vez a gente parou em [motivo]. Separei o material que eu mais mando pra dono de posto espremido na margem: como usar os seus dados pra sair da briga de centavo: https://www.clubpetro.com/materiais/fuja-da-guerra-de-precos-usando-dados-do-seu-posto-de-combustiveis" },
+      { t:"Artigo · a conta do cashback", q:"O número da Bain pronto.", x:"[nome], por que o crédito acumulado faz o cliente voltar, com o número da Bain na mesa (reter 5% a mais mexe no lucro entre 25% e 95%): https://blog.clubpetro.com/cashback-posto-de-combustivel/" },
+      { t:"Case Fialla · margem", q:"O único case público de margem.", x:"[nome], único case que eu conheço com resultado direto em margem: a Rede Fialla subiu 30% em 4 meses olhando pra quem já era cliente. Vale ver como: https://www.clubpetro.com/cases/rede-fialla" },
+      { t:"Guia · gestão financeira", q:"Quando ele abre o jogo do financeiro.", x:"[nome], já que o assunto foi caixa: esse guia mostra DRE por produto e os 3% a 8% de margem que costumam estar escondidos em despesa: https://blog.clubpetro.com/gestao-financeira/" }
     ]}
   ]},
   mudanca: { nome: "Mudança", etapas: [
-    { id:"d2", dia:"REABERTURA · D+2", titulo:"A confissão que desarma", quando:"Admite o que ele teme antes que ele precise dizer. Depois da confissão, a prova.", opts:[
-      { t:"Padrão · a confissão", q:"O default: honestidade primeiro, case da 3M na sequência.", x:"Oi [nome], Moises da ClubPetro. Vou te falar o que pouca gente da minha área fala: as duas primeiras semanas de implantação dão trabalho mesmo. Por isso existe uma pessoa de onboarding dedicada ao posto. A Rede 3M botou 100% da pista batendo meta em 10 dias. Quer ver como foi por dentro?" },
-      { ramo:"SE ELE RESPONDER", t:"A sequência · o vídeo de 1 minuto", q:"A prova mais barata que a gente tem.", x:"Esse é o app na mão do frentista, 1 minuto, sem edição bonita: https://www.youtube.com/watch?v=tIWj65u6rlI. Repara que é menos tela que maquininha de cartão. Posso te mandar também o plano de implantação do seu posto, com datas e quem faz o quê?" },
+    { id:"d2", dia:"REABERTURA · D+2", titulo:"A confissão que desarma", quando:"Admite o que ele teme antes dele dizer. Depois, a prova.", opts:[
+      { t:"Padrão · a confissão", q:"Honestidade primeiro, case da 3M na sequência.", x:"Oi [nome], Moises da ClubPetro. Vou te falar o que vendedor costuma esconder: as duas primeiras semanas de implantação dão trabalho mesmo. Por isso tem uma pessoa de onboarding só pro seu posto. A Rede 3M botou 100% da pista batendo meta em 10 dias. Quer ver como foi?" },
+      { t:"Pela notícia · a nota fiscal de agosto", q:"Pro lead que adia tecnologia.", x:"Oi [nome], Moises da ClubPetro. A partir de agosto, nota fiscal sem os campos novos é rejeitada: tecnologia atrasada virou risco até na burocracia. Lembrei da sua preocupação com o time. Posso te mandar 1 minuto de como o frentista usa o nosso app na pista?" },
+      { ramo:"SE ELE RESPONDER", t:"A sequência · o vídeo de 1 minuto", q:"A prova mais barata.", x:"Esse é o app na mão do frentista, 1 minuto, sem edição: https://www.youtube.com/watch?v=tIWj65u6rlI. Repara que é menos tela que a maquininha. Se fizer sentido, o próximo passo é te mostrar o plano de implantação do seu posto, com datas." },
       { ramo:"SE NÃO RESPONDER · MANHÃ SEGUINTE", t:"Follow-up de 1 linha", q:"", x:"Bom dia, [nome]. Aquele vídeo de 1 minuto do app na pista continua aqui. Te mando?" }
     ]},
-    { id:"d7", dia:"CONVITE PRO RAIO-X · D+7", titulo:"Gente igual a ele", quando:"Quando a edição tiver cliente convidado, esse é o convite mais forte da família inteira.", opts:[
-      { t:"O convite", q:"", x:"[nome], [dia] às [hora] no Raio-X ao vivo tem um dono de posto mostrando a rotina dele na plataforma, sem roteiro. Ele tinha o mesmo receio que você: que o time não fosse dar conta. Vale mais ver ele contando do que eu prometendo. Reservei sua vaga. Posso te mandar o link?" }
+    { id:"d7", dia:"CONVITE PRO RAIO-X · D+7", titulo:"Gente igual a ele", quando:"Com cliente convidado na sala, é o convite mais forte da família.", opts:[
+      { t:"O convite", q:"", x:"[nome], toda terça no Raio-X ao vivo tem um dono de posto mostrando a rotina dele na plataforma, sem roteiro. Ele tinha o mesmo receio que você, do time não dar conta. Vale mais ver ele contando do que eu prometendo. Reservo sua vaga?" }
     ]},
-    { id:"lig", dia:"LIGAÇÃO DE CONTEXTO · D+15", titulo:"Roteiro", quando:"“Implantação” é um guarda-chuva: embaixo mora rotina, tecnologia ou equipe, e cada um pede um amparo diferente. Nomeia o medo exato.", roteiro:true, opts:[
-      { t:"Roteiro da ligação", q:"", x:"Abertura: “Oi [nome], Moises da ClubPetro. Sem venda: só quero entender uma coisa da nossa conversa.”\n1. Nomear o medo: “o que te preocupou mais: a rotina da pista, a tecnologia em si ou a adesão da equipe?”\n2. Teste da realidade (com leveza, é um elogio): “seu time já opera maquininha, WhatsApp e sistema da distribuidora. O que te faz achar que o nosso app seria o problema?”\n3. A garantia que falta: “o que precisaria estar garantido, preto no branco, pra valer um teste?”\nFecho, um caminho só: “começa por 1 módulo, com [onboarding] do lado do seu time nas primeiras semanas. Te mando o plano de implantação com datas ainda hoje?”\nDepois: nota no card com o medo exato que ele nomeou." }
+    { id:"lig", dia:"LIGAÇÃO DE CONTEXTO · D+15", titulo:"Roteiro", quando:"“Implantação” é guarda-chuva: embaixo mora rotina, tecnologia ou equipe. Nomeia o medo.", roteiro:true, opts:[
+      { t:"Roteiro da ligação", q:"", x:"Abertura: “Oi [nome], Moises da ClubPetro. Sem venda: só quero entender uma coisa.”\n1. Nomear o medo: “o que te preocupou mais: a rotina da pista, a tecnologia ou a adesão da equipe?”\n2. Teste da realidade (com leveza): “seu time já usa maquininha, WhatsApp e sistema da distribuidora. O que faz achar que o nosso app seria o problema?”\n3. A garantia que falta: “o que precisaria estar garantido, preto no branco, pra valer um teste?”\nFecho, um caminho só: “começa por um módulo, com [onboarding] do lado do seu time nas primeiras semanas. Te mando o plano com datas hoje?”\nDepois: nota no card com o medo exato." }
     ]},
-    { id:"d25", dia:"PROPOSTA FINAL · D+25", titulo:"Mão segura", quando:"A condição dessa família não é preço: é acompanhamento. O que se compra aqui é segurança.", cond:true, opts:[
-      { t:"A condição, com validade", q:"", x:"[nome], essa é a última mensagem que te mando por agora. O desenho que fechei pro seu caso: implantação assistida, começando por 1 módulo só, com onboarding dedicado segurando a operação junto com o seu time nas primeiras semanas. [condição], válida até [data]. Topa 20 minutos pra ver o plano de implantação do seu posto, com datas e quem faz o quê?" }
+    { id:"d25", dia:"PROPOSTA FINAL · D+25", titulo:"Mão segura", quando:"A condição aqui não é preço, é acompanhamento.", cond:true, opts:[
+      { t:"A condição, com validade", q:"", x:"[nome], essa é a última mensagem que te mando por agora. O desenho pro seu caso: [condição], válida até [data]. Começando por um módulo só, com onboarding dedicado do lado do seu time nas primeiras semanas. Topa 20 minutos pra ver o plano de implantação com datas?" }
     ]},
-    { id:"lib", dia:"ENVIO DE CONTEÚDO", titulo:"Escolhe o material, a mensagem sai pronta", quando:"A chamada já vem linkada ao que a gente entrega. Um por vez; se ele responder, emenda.", opts:[
-      { t:"Vídeo do frentista · puxando o motivo", q:"Usa o gancho da última conversa. Preenche o campo do motivo.", x:"Oi [nome], Moises da ClubPetro. Da última vez a gente parou em [motivo]. Te mando 1 minuto de vídeo, sem edição: o app na mão do frentista, rodando na pista. Repara que é menos tela que maquininha: https://www.youtube.com/watch?v=tIWj65u6rlI" },
-      { t:"Case 3M · o time deu conta", q:"Responde o medo central com gente igual.", x:"[nome], o case pra quem tem receio do time: a Rede 3M botou 100% da pista batendo meta em 10 dias de implantação. Vale ver a história: https://www.clubpetro.com/historias-de-sucesso/rede-3m" },
-      { t:"Material · o treino pronto da equipe", q:"Mostra o tamanho real do esforço.", x:"[nome], o treino da equipe já existe pronto, o mesmo que os postos usam com a gente: o que o frentista fala, como aborda, como bate meta. Baixa e mede o esforço real: https://www.clubpetro.com/materiais/treinamento-para-frentistas-aumente-suas-vendas-na-pista" },
-      { t:"Central Ensina · o suporte às claras", q:"Pro cético de suporte.", x:"[nome], pra você ver que o acompanhamento não é promessa: a nossa central de ajuda é aberta, dá pra fuçar tudo antes de decidir qualquer coisa: https://ensina.clubpetro.com/pt-BR/" }
+    { id:"lib", dia:"ENVIO DE CONTEÚDO", titulo:"Escolhe o material, a mensagem sai pronta", quando:"Chamada linkada ao conteúdo. Um por vez.", opts:[
+      { t:"Vídeo do frentista · puxando o motivo", q:"Preenche o campo do motivo.", x:"Oi [nome], Moises da ClubPetro. Da última vez a gente parou em [motivo]. Te mando 1 minuto de vídeo, sem edição: o app na mão do frentista, rodando na pista. Menos tela que maquininha: https://www.youtube.com/watch?v=tIWj65u6rlI" },
+      { t:"Case 3M · o time deu conta", q:"Responde o medo central.", x:"[nome], o case pra quem tem receio do time: a Rede 3M botou 100% da pista batendo meta em 10 dias de implantação: https://www.clubpetro.com/historias-de-sucesso/rede-3m" },
+      { t:"Material · o treino pronto", q:"Mostra o tamanho real do esforço.", x:"[nome], o treino da equipe já existe pronto, o mesmo que os postos usam com a gente: o que o frentista fala, como aborda, como bate meta. Baixa e mede o esforço real: https://www.clubpetro.com/materiais/treinamento-para-frentistas-aumente-suas-vendas-na-pista" },
+      { t:"Case Senna · implantação em 3 meses", q:"Pro cético de suporte.", x:"[nome], pra você ver que o acompanhamento não é promessa: a Rede Senna estruturou tudo em 3 meses, do frentista ao gerente. A história completa: https://www.clubpetro.com/historias-de-sucesso/rede-senna" }
     ]}
   ]},
   espera: { nome: "Espera", etapas: [
-    { id:"d2", dia:"REGISTRO DA TRAVA · D+2", titulo:"A confirmação honesta", quando:"Confirma a trava com precisão (ela vira o gatilho no card), promete o aviso e sai. Antes: confere a lista de integrações.", opts:[
-      { t:"Trava técnica · com menu numerado", q:"Pra perda por ERP, POS, app ou funcionalidade.", x:"Oi [nome], Moises da ClubPetro. Anotei aqui: o que travou a nossa conversa foi a integração com [ERP]. Combinado é combinado: no dia em que sair, você é o primeiro que eu chamo, com condição de primeira leva. Só me confirma pra eu anotar certo: 1 = é o [ERP] mesmo · 2 = outro sistema · 3 = fechei com outra ferramenta." },
-      { t:"Assinou com concorrente", q:"Zero pressão: quem acabou de assinar interpreta oferta como desespero.", x:"Oi [nome], Moises da ClubPetro. Soube que vocês fecharam com a [ferramenta]. Escolha feita, respeito total, e torço pra resolver, porque o problema é o que importa. Vou aparecer por aqui de vez em quando com novidade nossa, sem pitch. Combinado?" }
+    { id:"d2", dia:"REGISTRO DA TRAVA · D+2", titulo:"A confirmação honesta", quando:"Confirma a trava (vira o gatilho no card), promete o aviso e sai.", opts:[
+      { t:"Trava técnica · com menu numerado", q:"Pra perda por ERP, POS ou app.", x:"Oi [nome], Moises da ClubPetro. Anotei aqui: o que travou foi a integração com [ERP]. Combinado é combinado, no dia em que sair você é o primeiro que eu chamo, com prioridade. Só confirma pra eu anotar certo: 1 = é o [ERP] mesmo · 2 = outro sistema · 3 = fechei com outra ferramenta." },
+      { t:"Assinou com concorrente", q:"Zero pressão.", x:"Oi [nome], Moises da ClubPetro. Soube que fecharam com a [ferramenta]. Escolha feita, respeito total, e torço pra resolver. Vou aparecer de vez em quando com alguma novidade nossa, sem pitch. Combinado?" }
     ]},
-    { id:"d7", dia:"CONVITE LEVE · D+7", titulo:"Camarote", quando:"O único convite da família, vendido como benchmark. Depois dele, silêncio até o trimestral ou o gatilho.", opts:[
-      { t:"O convite", q:"", x:"[nome], sem pitch: [dia] às [hora] tem o Raio-X ao vivo, análise de um posto real na tela. Enquanto o seu cenário não muda, vale assistir de camarote, nem que seja pra comparar com o que você tem hoje. Quer o link?" }
+    { id:"d7", dia:"CONVITE LEVE · D+7", titulo:"Camarote", quando:"O único convite da família, vendido como benchmark.", opts:[
+      { t:"O convite", q:"", x:"[nome], sem pitch: toda terça tem o Raio-X ao vivo, um posto real analisado na tela. Enquanto o seu cenário não muda, vale assistir de camarote, nem que seja pra comparar com o que você tem hoje. Quer o link?" }
     ]},
-    { id:"tri", dia:"NOVIDADES DO TRIMESTRE", titulo:"A presença que não pede", quando:"Uma por trimestre, sempre com novidade de produto de verdade. Atualizar as 3 novidades com o Guilherme.", opts:[
-      { t:"Modelo do trimestre atual", q:"", x:"[nome], resumo do trimestre em 3 linhas, como prometi: a Roleta Premiada agora roda direto na maquininha (Getnet, Stone, Cielo e mais), a Análise 360 ganhou IA que manda insight do posto por WhatsApp, e entraram integrações novas na lista. Se alguma dessas destravar seu cenário, me chama. Se não, sigo por aqui." }
+    { id:"tri", dia:"NOVIDADES DO TRIMESTRE", titulo:"A presença que não pede", quando:"Uma por trimestre, sempre com novidade real. Atualizar as 3 com o Guilherme.", opts:[
+      { t:"Modelo do trimestre atual", q:"", x:"[nome], o trimestre em três linhas, como prometi: a Roleta Premiada agora roda direto na maquininha, a Análise 360 ganhou IA que manda insight no WhatsApp, e entraram integrações novas. Se alguma destravar seu cenário, me chama. Se não, sigo por aqui." }
     ]},
-    { id:"gat", dia:"GATILHO", titulo:"O bote · quando o evento chega", quando:"Integração lançada dispara no mesmo dia. Concorrência abre a janela em D+180, com a pergunta de feedback que não tem casaca.", cond:true, opts:[
-      { t:"Integração lançada · no dia", q:"Prioridade máxima da semana quando acontecer.", x:"[nome], saiu. A integração com [ERP] está no ar. Como combinado, você é o primeiro que eu chamo: [condição] pra primeira leva, válida até [data]. Topa 15 minutos essa semana pra ver funcionando no seu cenário?" },
-      { t:"Concorrência · D+180, janela de renovação", q:"Seis meses depois da assinatura. Feedback primeiro, comparação depois.", x:"Oi [nome], Moises da ClubPetro. Faz uns 6 meses que vocês foram pra [ferramenta]. Pergunta sincera, sem casaca: o que ela entrega bem, e o que ficou faltando? Seu retorno me ajuda de verdade. E se valer a pena comparar na renovação, eu monto o lado a lado, sem forçar nada." }
+    { id:"gat", dia:"GATILHO", titulo:"O bote · quando o evento chega", quando:"Integração lançada dispara no dia. Concorrência abre em D+180, com pergunta de feedback.", cond:true, opts:[
+      { t:"Integração lançada · no dia", q:"Prioridade máxima da semana.", x:"[nome], saiu. A integração com [ERP] está no ar. Como combinado, você é o primeiro que eu chamo: [condição] pra primeira leva, válida até [data]. Topa 15 minutos essa semana pra ver rodando no seu cenário?" },
+      { t:"Concorrência · D+180", q:"Feedback primeiro, comparação depois.", x:"Oi [nome], Moises da ClubPetro. Faz uns 6 meses que foram pra [ferramenta]. Pergunta sincera, sem casaca: o que ela entrega bem, e o que ficou faltando? Seu retorno me ajuda, e se valer comparar na renovação, eu monto o lado a lado." }
     ]},
-    { id:"lib", dia:"ENVIO DE CONTEÚDO", titulo:"Escolhe o material, a mensagem sai pronta", quando:"Presença leve: conteúdo aqui é raro e sempre novidade de verdade. Um por trimestre já é muito.", opts:[
-      { t:"Lista de integrações", q:"A checagem e a resposta objetiva pra trava técnica.", x:"[nome], a lista de integrações de hoje, pra você conferir se o seu sistema já entrou (são 19 ERPs e 11 maquininhas, e cresce): https://www.clubpetro.com/integracoes" },
-      { t:"Novidade · Roleta na maquininha", q:"Concreta e visível, não exige conversa comercial.", x:"[nome], novidade que talvez te interesse mesmo com o cenário travado: a Roleta Premiada agora roda direto na maquininha (Getnet, Stone, Cielo e outras). Abasteceu, girou, ganhou: https://www.clubpetro.com/roleta-premiada" },
-      { t:"Notícia · Premmia com IA", q:"Abridor pra quem assinou concorrente.", x:"[nome], do mercado, sem venda: a Vibra colocou IA no Premmia, personalizando oferta dentro do app. As bandeiras estão acelerando. Vale saber pra onde o jogo vai: https://tiinside.com.br/25/05/2026/vibra-adota-estrategia-ia-first-para-ampliar-eficiencia-do-programa-de-fidelidade-com-orquestracao-de-pagamentos/" }
+    { id:"lib", dia:"ENVIO DE CONTEÚDO", titulo:"Escolhe o material, a mensagem sai pronta", quando:"Conteúdo aqui é raro e sempre novidade. Um por trimestre já é muito.", opts:[
+      { t:"Lista de integrações", q:"A checagem e a resposta pra trava técnica.", x:"[nome], a lista de integrações de hoje, pra você conferir se o seu sistema já entrou (19 ERPs e 11 maquininhas, e cresce): https://www.clubpetro.com/integracoes" },
+      { t:"Novidade · Roleta na maquininha", q:"Concreta e visível.", x:"[nome], novidade que talvez te interesse mesmo com o cenário travado: a Roleta Premiada agora roda direto na maquininha (Getnet, Stone, Cielo e outras). Abasteceu, girou, ganhou: https://www.clubpetro.com/roleta-premiada" },
+      { t:"Notícia · Premmia com IA", q:"Abridor pra quem assinou concorrente.", x:"[nome], do mercado, sem venda: a Vibra colocou IA no Premmia. As bandeiras estão acelerando. Vale saber pra onde o jogo vai: https://tiinside.com.br/25/05/2026/vibra-adota-estrategia-ia-first-para-ampliar-eficiencia-do-programa-de-fidelidade-com-orquestracao-de-pagamentos/" }
     ]}
   ]},
   indicacao: { nome: "Indicação (todas as famílias)", etapas: [
-    { id:"ped", dia:"PEDIDO DE INDICAÇÃO", titulo:"2 nomes, fora da praça", quando:"Só pra quem teve contato real com você. Aceita o não de verdade antes de pedir: a venda encerra, aí o pedido nasce leve.", opts:[
-      { t:"A · Pós “não” educado", q:"O melhor momento: ele está aliviado e levemente em dívida pela sua elegância.", x:"Fechado, [nome]. Obrigado pela franqueza, e pode ficar tranquilo que não volto com oferta. Só um pedido de colega: dos donos de posto que você conhece, tem uns 2, de fora da sua praça, que vivem brigando com [dor]? Se topar, me passa o contato que eu mesmo chamo e deixo claro que você só fez a ponte." },
-      { t:"B · Elogiou, não avançou", q:"Na sequência da ligação em que ele elogiou mas não seguiu.", x:"[nome], você falou na ligação que gostou da ideia, só não é o momento do posto. Respeito. Então me ajuda numa coisa: quais 2 donos de posto, fora da sua região, estão apanhando disso agora? Te mando um resumo de 3 linhas e você só encaminha. Se render negócio, eu volto aqui pra te agradecer do jeito certo." },
-      { t:"C · Assinou com concorrente", q:"Sem casaca: a escolha dele fica de pé, o pedido vai pra fora da praça.", x:"[nome], boa escolha, o que importa é o posto resolver isso. Zero ressentimento, e daqui uns meses te chamo pra saber se atendeu. Enquanto isso: tem algum colega dono de posto, fora da sua praça, que ainda sofre com esse problema? Me apresenta 2 numa linha aqui no WhatsApp que eu assumo a conversa dali." },
-      { t:"D · Fim sem resposta · EXPERIMENTO", q:"Só como experimento medido em 10 leads. Quem nunca respondeu não construiu a boa vontade que sustenta o pedido.", x:"[nome], prometo que essa é a última mensagem. Se isso não faz sentido pro seu posto hoje, tudo certo. Só deixa eu aproveitar a saída: conhece 1 ou 2 donos de posto penando com fidelização? Manda só o nome e a cidade que eu cuido do resto. E se preferir, nem menciono seu nome. Obrigado pelo seu tempo." }
+    { id:"ped", dia:"PEDIDO DE INDICAÇÃO", titulo:"2 nomes, fora da praça", quando:"Só pra quem teve contato real. Aceita o não antes de pedir.", opts:[
+      { t:"A · Pós “não” educado", q:"O melhor momento.", x:"Fechado, [nome]. Obrigado pela franqueza, e pode ficar tranquilo que não volto com oferta. Só um pedido de colega: dos donos de posto que você conhece, tem uns 2, de fora da sua praça, que vivem brigando com [dor]? Se topar, me passa o contato que eu mesmo chamo e deixo claro que você só fez a ponte." },
+      { t:"B · Elogiou, não avançou", q:"Na sequência da ligação.", x:"[nome], você falou que gostou da ideia, só não é o momento do posto. Respeito. Então me ajuda numa coisa: quais 2 donos de posto, fora da sua região, estão apanhando disso agora? Te mando um resumo de 3 linhas e você só encaminha." },
+      { t:"C · Assinou com concorrente", q:"Sem casaca.", x:"[nome], boa escolha, o que importa é o posto resolver isso. Zero ressentimento, e daqui uns meses te chamo pra saber se atendeu. Enquanto isso: tem algum colega dono de posto, fora da sua praça, que ainda sofre com esse problema? Me apresenta 2 aqui que eu assumo a conversa." },
+      { t:"D · Fim sem resposta · EXPERIMENTO", q:"Só como experimento em 10 leads.", x:"[nome], prometo que essa é a última mensagem. Se isso não faz sentido pro seu posto hoje, tudo certo. Só deixa eu aproveitar a saída: conhece 1 ou 2 donos de posto penando com fidelização? Manda só o nome e a cidade que eu cuido do resto. E se preferir, nem menciono seu nome." }
     ]}
   ]}
 };
+
+var CONDICOES = [
+  "seu diagnóstico já feito e a proposta recalculada pro seu momento",
+  "começar pelo plano Comum, com um módulo de resgate só, e subir de plano quando o resultado aparecer",
+  "montar o plano pelo módulo que resolve a sua dor agora (desconto na bomba, prêmios ou sorteio)",
+  "implantação assistida com onboarding dedicado, começando enxuto",
+  "Gestão de Metas inclusa pra engajar o time (plano Aditivado)",
+  "prioridade e condição de primeira leva no lançamento"
+];
 
 var TOKENS = [
   ["nome","Nome do lead"],
@@ -371,15 +390,17 @@ function carregar(){ if(!podeSalvar) return; try { var v = JSON.parse(window.loc
 function salvar(){ if(!podeSalvar) return; try { window.localStorage.setItem(LSKEY, JSON.stringify(STORE)); } catch(e) {} }
 
 function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function fmtData(iso){ var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso); return m ? (m[3] + "/" + m[2] + "/" + m[1]) : iso; }
+function valDe(k){ var v = (STORE[k] || "").trim(); if (k === "data" && v) v = fmtData(v); return v; }
 function substHtml(t){
   return esc(t).replace(TOKRE, function(m, k){
-    var v = (STORE[k] || "").trim();
+    var v = valDe(k);
     return v ? "<strong>" + esc(v) + "</strong>" : "<span class=\"tok\">[" + k + "]</span>";
   });
 }
 function substTexto(t){
   return t.replace(TOKRE, function(m, k){
-    var v = (STORE[k] || "").trim();
+    var v = valDe(k);
     return v ? v : "[" + k + "]";
   });
 }
@@ -388,8 +409,7 @@ function blocoWa(etapa, opt){
   div.className = "wa" + (etapa.roteiro ? " roteiro" : "") + (opt.ramo ? " thread" : "");
   var extra = etapa.roteiro ? " · roteiro, não é pra enviar" : "";
   var ramo = opt.ramo ? "<span class=\"ramo\">↳ " + esc(opt.ramo) + "</span>" : "";
-  var quando = opt.q ? "<span class=\"wa-quando\">" + esc(opt.q) + "</span>" : "";
-  div.innerHTML = ramo + "<span class=\"wa-label\">" + esc(opt.t) + extra + "</span><button class=\"cp\">copiar</button>" + quando + "<span class=\"wa-body\">" + substHtml(opt.x) + "</span>";
+  div.innerHTML = ramo + "<span class=\"wa-label\">" + esc(opt.t) + extra + "</span><button class=\"cp\">copiar</button><span class=\"wa-body\">" + substHtml(opt.x) + "</span>";
   div.dataset.texto = opt.x;
   return div;
 }
@@ -459,14 +479,31 @@ function renderInputs(){
   bInputs.innerHTML = "";
   if (!toks.length) { bInputs.innerHTML = "<div class=\"vazio\">Essa mensagem não tem campos pra preencher.</div>"; return; }
   toks.forEach(function(par){
-    var lb = document.createElement("label"); lb.className = "fld";
+    var lb = document.createElement("label"); lb.className = "fld" + (par[0] === "condição" ? " wide" : "");
     lb.textContent = par[1];
     var inp = document.createElement("input");
-    inp.type = "text"; inp.value = STORE[par[0]] || "";
+    inp.type = par[0] === "data" ? "date" : "text";
+    inp.value = STORE[par[0]] || "";
     inp.addEventListener("input", function(){
       STORE[par[0]] = inp.value; salvar(); renderPreview(); renderFamilias();
     });
     lb.appendChild(inp);
+    if (par[0] === "condição") {
+      var box = document.createElement("div"); box.className = "cond-chips";
+      var lbl = document.createElement("span"); lbl.className = "lbl";
+      lbl.textContent = "Sugestões (o número é o que o Premoli liberar):";
+      box.appendChild(lbl);
+      CONDICOES.forEach(function(c){
+        var ch = document.createElement("button"); ch.type = "button"; ch.className = "chip"; ch.textContent = c;
+        ch.addEventListener("click", function(ev){
+          ev.preventDefault();
+          STORE["condição"] = c; inp.value = c;
+          salvar(); renderPreview(); renderFamilias();
+        });
+        box.appendChild(ch);
+      });
+      lb.appendChild(box);
+    }
     bInputs.appendChild(lb);
   });
 }
@@ -556,7 +593,7 @@ popFam(); popEtapas(); popOpts();
 renderInputs(); renderPreview(); renderFamilias();
 
 // Deep link: ?fam=valor|dinheiro|mudanca|espera|indicacao (&etapa=d2|d7|lig|d25|lib|tri|gat|ped)
-// abre o montador já na família/etapa certa — é o link que a tarefa do Kommo manda.
+// abre o montador já na família/etapa certa: é o link que a tarefa do Kommo manda.
 (function(){
   var par = {};
   window.location.search.slice(1).split("&").forEach(function(p){
